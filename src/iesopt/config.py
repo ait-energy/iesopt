@@ -17,7 +17,7 @@ class Config:
         "IESOPT_JULIA": "1.13.4",
         "IESOPT_CORE": "https://github.com/ait-energy/IESopt.jl#v2.12.2",
         "IESOPT_JUMP": "1.32.1",
-        "IESOPT_SOLVER_HIGHS": "1.27.0",
+        "IESOPT_SOLVER_HIGHS": "1.28.0",
         "IESOPT_MULTITHREADED": "no",  # yes, no
         "IESOPT_OPTIMIZATION": "latency",  # rapid, latency, normal, performance
     }

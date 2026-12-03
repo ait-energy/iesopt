@@ -501,7 +501,7 @@ wheels = [
 
 [[package]]
 name = "iesopt"
-version = "2.14.3.dev0"
+version = "2.14.3"
 source = { editable = "." }
 dependencies = [
     { name = "juliacall" },
